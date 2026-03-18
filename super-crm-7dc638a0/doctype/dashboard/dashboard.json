@@ -1,0 +1,12 @@
+{
+    "name": "Dashboard",
+    "module": "Super-crm-7dc638a0",
+    "doctype": "DocType",
+    "fields": [
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "label": "Title"
+        }
+    ]
+}
